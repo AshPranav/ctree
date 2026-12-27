@@ -1,4 +1,4 @@
-# Directory Tree
+# CTree
 
 A simple command-line directory tree visualizer written in C. Recursively displays files and directories in a hierarchical structure, with colored directory names and tree-style connectors.
 
